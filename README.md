@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @em1127000
+- 👋 Hi, I’m @em
 - 👀 I’m interested in leaning, exploring
 - 🌱 I’m currently learning javascript, python
 - 💞️ I’m looking to collaborate on ...
